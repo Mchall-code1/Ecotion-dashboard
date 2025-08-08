@@ -1,0 +1,27 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --muted: #6b7280;
+}
+.text-muted-foreground { color: var(--muted); }
+.card { @apply rounded-2xl shadow p-4 bg-white border; }
+.btn { @apply inline-flex items-center gap-2 px-3 py-2 rounded-xl border; }
+.badge { @apply inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-xs border; }
+.input { @apply border rounded-xl px-3 py-2; }
+.progress { @apply w-full h-2 rounded-full bg-gray-200; }
+.progress > span { @apply block h-2 rounded-full bg-gray-800; }
+
+body {
+  background: linear-gradient(135deg, #b4ec51, #f9f871, #1cb5e0);
+  background-size: 400% 400%;
+  animation: gradientShift 15s ease infinite;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}

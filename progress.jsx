@@ -1,0 +1,1 @@
+export function Progress({ value = 0 }) { const pct = Math.max(0, Math.min(100, value)); return <div className="progress"><span style={{ width: `${pct}%` }} /></div> }
